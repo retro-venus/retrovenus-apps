@@ -29,7 +29,7 @@ jobs:
               continue
             fi
             url="https://retrovenus.tv/apps/downloads/a/$filename?v=$version-$short"
-            curl --fail --show-error --silent --retry 3 --proto '=https' "$url" --output "$filename"
+            curl --fail --show-error --silent --location --max-redirs 4 --proto-redir '=https' --retry 3 --write-out 'HTTP %{http_code}; %{content_type}; %{size_download} bytes; redirects=%{num_redirects}\n' --proto '=https' "$url" --output "$filename"
             printf '%s  %s\n' "$digest" "$filename" | sha256sum --check
             gh release create "$tag" "$filename" --target main --title "$app v$version" --notes '다운로드와 사용 방법은 https://retrovenus.tv/apps/ 에서 확인하세요.' --latest=false
           done <<'RELEASES'
