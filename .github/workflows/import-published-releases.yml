@@ -1,0 +1,39 @@
+name: Import published app releases
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-published-releases.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Verify and publish the files formerly hosted on retrovenus.tv
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          while read -r app version filename digest; do
+            short="${digest:0:12}"
+            tag="${app}-v${version}-${short}"
+            if gh api "repos/$GH_REPO/releases/tags/$tag" >/dev/null 2>&1; then
+              actual=$(gh api "repos/$GH_REPO/releases/tags/$tag" --jq '.assets[] | select(.name == "'"$filename"'") | .digest')
+              test "$actual" = "sha256:$digest"
+              continue
+            fi
+            url="https://retrovenus.tv/apps/downloads/a/$filename?v=$version-$short"
+            curl --fail --show-error --silent --retry 3 --proto '=https' "$url" --output "$filename"
+            printf '%s  %s\n' "$digest" "$filename" | sha256sum --check
+            gh release create "$tag" "$filename" --target main --title "$app v$version" --notes '다운로드와 사용 방법은 https://retrovenus.tv/apps/ 에서 확인하세요.' --latest=false
+          done <<'RELEASES'
+          RedPen 1.0.42 RedPen.exe 08d72d58eb9364f8e3d87f102ae9f27f62749087fae1ff75a929ba88bdb17308
+          NightDim 1.6.0 NightDim.exe c2f529ee7ce3490b8dd13f4f47830ae672c49de84c658c1290839ebe2c90a8fc
+          CintiqFanKeeper 1 CintiqFanKeeper.zip f9b913b19ef6423d98f2cfb447ed0239888ae089cf311892cd347293c4d7b7c8
+          RELEASES
