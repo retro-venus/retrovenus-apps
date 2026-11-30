@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "apps": {
+    "RedPen": {
+      "title": "RedPen",
+      "filename": "RedPen.exe",
+      "platform": "Windows",
+      "description": "",
+      "version": "1.0.42",
+      "sha256": "08d72d58eb9364f8e3d87f102ae9f27f62749087fae1ff75a929ba88bdb17308",
+      "size": 66230005,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/RedPen-v1.0.42-08d72d58eb93/RedPen.exe?download=1"
+    },
+    "NightDim": {
+      "title": "NightDim",
+      "filename": "NightDim.exe",
+      "platform": "Windows",
+      "description": "",
+      "version": "1.6.1",
+      "sha256": "107ee696eebc975dcb1707f5fc0fc473ded6c0c72cf89fc9ee581daac9371a23",
+      "size": 86016,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/NightDim-v1.6.1-107ee696eebc/NightDim.exe?download=1"
+    },
+    "CintiqFanKeeper": {
+      "title": "Cintiq Fan Keeper",
+      "filename": "CintiqFanKeeper.zip",
+      "platform": "Windows",
+      "description": "Wacom Cintiq Pro 16의 팬 저속 모드를 주기적으로 다시 적용하는 트레이 앱입니다. ZIP을 풀고 CintiqFanKeeper.vbs를 실행하세요.",
+      "version": "1",
+      "sha256": "f9b913b19ef6423d98f2cfb447ed0239888ae089cf311892cd347293c4d7b7c8",
+      "size": 134020,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/CintiqFanKeeper-v1-f9b913b19ef6/CintiqFanKeeper.zip?download=1"
+    }
+  }
+}
