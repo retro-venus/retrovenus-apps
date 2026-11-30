@@ -27,9 +27,9 @@
       "platform": "Windows",
       "description": "Wacom Cintiq Pro 16의 팬 저속 모드를 주기적으로 다시 적용하는 트레이 앱입니다. ZIP을 풀고 CintiqFanKeeper.vbs를 실행하세요.",
       "version": "1",
-      "sha256": "f9b913b19ef6423d98f2cfb447ed0239888ae089cf311892cd347293c4d7b7c8",
-      "size": 134020,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/CintiqFanKeeper-v1-f9b913b19ef6/CintiqFanKeeper.zip?download=1"
+      "sha256": "c5dde60ec4327bec9e9c92db08c8687bb337e3117bdb4c81491957821e2ebcd8",
+      "size": 134380,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/CintiqFanKeeper-v1-c5dde60ec432/CintiqFanKeeper.zip?download=1"
     }
   }
 }
