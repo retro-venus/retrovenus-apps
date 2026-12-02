@@ -36,31 +36,32 @@
       "filename": "AppOrganizer.exe",
       "platform": "Windows",
       "description": "",
-      "version": "1.5.0",
-      "sha256": "01c6180c8b61b8747ce9c6b35aab4e67725b1f5d6a1b45d5b9748e34b8aedd28",
-      "size": 87040,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.5.0-01c6180c8b61/AppOrganizer.exe?download=1"
+      "version": "1.6.0",
+      "sha256": "58e2392600c64424b6f662c6e5a63cc67368fac2706d1f80cfb79f309ec78997",
+      "size": 93184,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.6.0-58e2392600c6/AppOrganizer.exe?download=1"
     },
     "Workspacer": {
       "title": "Workspacer",
       "filename": "Workspacer.exe",
       "platform": "Windows",
       "description": "여러 모니터의 앱과 창 배치를 최대 8개까지 저장합니다. 트레이 메뉴 또는 Shift+F1~F8로 원하는 배치를 불러옵니다.",
-      "image": "apporganizer-fill.png",
-      "imageAlt": "꽉 채우기의 좌우 1:3, 1:2, 1:1 분할 예시. 가운데 화면은 오른쪽 두 창을 위아래 반씩 배치한 모습입니다.",
+      "image": "workspacer-monitor-fill.png",
+      "imageAlt": "화면 채우기의 좌우 1:3, 1:2, 1:1 분할 예시. 가운데 화면은 오른쪽 두 창을 위아래 반씩 배치한 모습입니다.",
       "usage": [
         "Workspacer.exe를 계속 사용할 폴더에 저장한 뒤 실행합니다. 처음 실행하면 현재 배치가 자동 저장됩니다. 이전 버전을 수동 업데이트할 때는 기존 트레이 앱을 종료한 뒤 새 파일을 실행합니다.",
         "트레이 아이콘을 우클릭하면 1~8번이 항상 표시됩니다. 빈 번호 → ‘저장’에서 이름을 입력하고 현재 배치를 저장합니다. 최대 8개까지 사용할 수 있습니다.",
+        "우클릭 메뉴에서 저장된 항목을 다른 번호로 드래그하면 두 번호가 서로 바뀝니다. 빈 번호에 놓으면 그 번호로 이동합니다. 단축키도 새 번호를 따릅니다.",
         "트레이 아이콘을 좌클릭하면 클릭한 모니터에 저장된 워크스페이스만 표시됩니다. 번호와 이름을 선택하면 해당 배치를 불러옵니다. Esc로 목록을 닫을 수 있습니다.",
         "다른 앱을 사용하는 중에도 Shift+F1~F8을 누르면 같은 번호의 배치를 불러옵니다. 빈 번호의 단축키는 다른 앱에서 사용할 수 있습니다.",
         "트레이 아이콘 우클릭 → 워크스페이스 이름 → ‘불러오기’로도 배치를 복구할 수 있습니다. 같은 메뉴에서 ‘저장’, ‘이름 변경’, ‘삭제’를 선택할 수 있습니다. 저장 확인창에는 기존 이름이 표시됩니다.",
         "‘Windows 시작 시 자동 실행’과 ‘로그인 시 저장한 앱과 창 배치 불러오기’는 기본으로 켜져 있습니다. 로그인하면 선택된 워크스페이스의 앱과 창 배치를 복구합니다.",
-        "우클릭 메뉴 하단의 ‘꽉 채우기’는 좌우를 1:3·1:2·1:1 또는 그 반대, 상하를 반쪽이나 전체 높이에 맞춥니다."
+        "우클릭 → ‘화면 채우기’에서 모니터를 선택하면 그 화면의 창만 정렬합니다. 여러 화면을 함께 채우려면 ‘모든 모니터’를 선택합니다. 좌우는 1:3·1:2·1:1 또는 그 반대, 상하는 반쪽이나 전체 높이에 맞춥니다."
       ],
-      "version": "1.5.0",
-      "sha256": "01c6180c8b61b8747ce9c6b35aab4e67725b1f5d6a1b45d5b9748e34b8aedd28",
-      "size": 87040,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/Workspacer-v1.5.0-01c6180c8b61/Workspacer.exe?download=1"
+      "version": "1.6.0",
+      "sha256": "58e2392600c64424b6f662c6e5a63cc67368fac2706d1f80cfb79f309ec78997",
+      "size": 93184,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/Workspacer-v1.6.0-58e2392600c6/Workspacer.exe?download=1"
     }
   }
 }
