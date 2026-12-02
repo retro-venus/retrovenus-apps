@@ -1,0 +1,50 @@
+name: Sync app card icons
+on:
+  push:
+    branches: [main]
+    paths:
+      - release-catalog.json
+      - .github/scripts/card_icons.py
+      - .github/workflows/card-icons.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release-card-icons
+  cancel-in-progress: false
+jobs:
+  icons:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Install image readers
+        run: |
+          python3 -m venv "$RUNNER_TEMP/icon-env"
+          "$RUNNER_TEMP/icon-env/bin/pip" install --disable-pip-version-check --only-binary=:all: Pillow==12.3.0 pefile==2024.8.26
+      - name: Extract and verify icons
+        id: render
+        continue-on-error: true
+        run: '"$RUNNER_TEMP/icon-env/bin/python" .github/scripts/card_icons.py'
+      - name: Publish verified images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -d card-icons || exit 0
+          git add -- card-icons
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish icons from verified app packages'
+          gh auth setup-git
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
+      - name: Check extraction result
+        if: steps.render.outcome == 'failure'
+        run: exit 1
