@@ -30,6 +30,24 @@
       "sha256": "c5dde60ec4327bec9e9c92db08c8687bb337e3117bdb4c81491957821e2ebcd8",
       "size": 134380,
       "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/CintiqFanKeeper-v1-c5dde60ec432/CintiqFanKeeper.zip?download=1"
+    },
+    "AppOrganizer": {
+      "title": "AppOrganizer",
+      "filename": "AppOrganizer.exe",
+      "platform": "Windows",
+      "description": "여러 모니터의 창 배치를 저장하고 트레이에서 다시 엽니다. ‘꽉 채우기’로 창을 가까운 그리드에 맞출 수 있습니다.",
+      "image": "apporganizer-fill.png",
+      "imageAlt": "꽉 채우기의 좌우 1:3, 1:2, 1:1 분할 예시. 가운데 화면은 오른쪽 두 창을 위아래 반씩 배치한 모습입니다.",
+      "usage": [
+        "AppOrganizer.exe를 계속 사용할 폴더에 저장한 뒤 실행하세요. 처음 실행하면 현재 창 배치가 저장됩니다.",
+        "작업 표시줄의 숨겨진 아이콘 표시(∧)에서 AppOrganizer를 우클릭해 ‘현재 배치 저장’을 선택하세요. 좌클릭하면 저장한 앱을 열고, 목록 밖의 창은 최소화합니다.",
+        "‘꽉 채우기’를 누르면 좌우는 1:3·1:2·1:1 또는 그 반대, 상하는 반쪽이나 전체 높이로 맞춥니다. ‘직전 작업 되돌리기’로 돌아갈 수 있습니다.",
+        "‘Windows 시작 시 자동 실행’은 기본으로 켜져 있습니다. 로그인할 때 창까지 열려면 ‘로그인 시 저장한 앱과 창 배치 불러오기’도 체크하세요."
+      ],
+      "version": "1.1.0",
+      "sha256": "cfe07db1702ef571918d441ebcb171b15559c3d1799ee6a4ea4828c69ef97b19",
+      "size": 76288,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.1.0-cfe07db1702e/AppOrganizer.exe?download=1"
     }
   }
 }
