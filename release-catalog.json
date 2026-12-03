@@ -25,7 +25,7 @@
       "title": "Cintiq Fan Keeper",
       "filename": "CintiqFanKeeper.zip",
       "platform": "Windows",
-      "description": "Wacom Cintiq Pro 16의 팬 저속 모드를 주기적으로 다시 적용하는 트레이 앱입니다. ZIP을 풀고 CintiqFanKeeper.vbs를 실행하세요.",
+      "description": "Wacom Cintiq Pro 16의 팬 저속 모드를 주기적으로 다시 적용하는 트레이 앱입니다. 신티크가 시끄럽다면 사용해 보세요. ZIP을 풀고 CintiqFanKeeper.vbs를 실행하세요.",
       "version": "1",
       "sha256": "c5dde60ec4327bec9e9c92db08c8687bb337e3117bdb4c81491957821e2ebcd8",
       "size": 134380,
