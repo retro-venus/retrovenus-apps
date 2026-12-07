@@ -37,9 +37,9 @@
       "platform": "Windows",
       "description": "",
       "version": "1.0.2",
-      "sha256": "4745e2cb24fc534923c85a1519c49c2ff2ceb4836fd2285e7c90fd25be078a60",
-      "size": 119296,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.0.2-4745e2cb24fc/AppOrganizer.exe?download=1"
+      "sha256": "1377d6f09f314c71ca7715d1133051acf0a8aef4303e3131c02fcc684bce80e1",
+      "size": 119808,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.0.2-1377d6f09f31/AppOrganizer.exe?download=1"
     },
     "Workspacer": {
       "title": "Workspacer",
@@ -60,9 +60,9 @@
         "우클릭 → ‘화면 채우기’에서 모니터를 선택하면 그 화면의 창만 정렬합니다. 모니터 세 대를 가로로 두면 왼쪽·가운데·오른쪽, 세로로 두면 위쪽·가운데·아래쪽으로 표시됩니다. 여러 화면을 함께 채우려면 ‘모든 모니터’를 선택합니다. 좌우는 1:3·1:2·1:1 또는 그 반대, 상하는 반쪽이나 전체 높이에 맞춥니다."
       ],
       "version": "1.0.2",
-      "sha256": "4745e2cb24fc534923c85a1519c49c2ff2ceb4836fd2285e7c90fd25be078a60",
-      "size": 119296,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/Workspacer-v1.0.2-4745e2cb24fc/Workspacer.exe?download=1"
+      "sha256": "1377d6f09f314c71ca7715d1133051acf0a8aef4303e3131c02fcc684bce80e1",
+      "size": 119808,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/Workspacer-v1.0.2-1377d6f09f31/Workspacer.exe?download=1"
     }
   }
 }
