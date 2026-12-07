@@ -36,10 +36,10 @@
       "filename": "AppOrganizer.exe",
       "platform": "Windows",
       "description": "",
-      "version": "1.9.1",
-      "sha256": "01f70cdd334d74d6957d1364b0c228cbd48453cb30cc4ffffe1545046798b72f",
-      "size": 114688,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.9.1-01f70cdd334d/AppOrganizer.exe?download=1"
+      "version": "1.9.2",
+      "sha256": "e62db118999662c78499e614d4b8f7c8800e74f5754fbf28c06a3f6d6bcb9acd",
+      "size": 118272,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.9.2-e62db1189996/AppOrganizer.exe?download=1"
     },
     "Workspacer": {
       "title": "Workspacer",
@@ -54,15 +54,15 @@
         "우클릭 메뉴에서 저장된 항목을 다른 번호로 드래그하면 두 번호가 서로 바뀝니다. 빈 번호에 놓으면 그 번호로 이동합니다. 단축키도 새 번호를 따릅니다.",
         "트레이 아이콘에 마우스를 올리면 활성 워크스페이스의 번호와 이름이 표시됩니다. 좌클릭하면 클릭한 모니터에 저장된 워크스페이스만 표시됩니다. 번호와 이름을 선택하면 해당 배치를 불러옵니다. Esc로 목록을 닫을 수 있습니다.",
         "각 번호와 이름 아래에 단축키가 표시됩니다. 기본 조합은 Shift+F1~F8입니다. 우클릭 → ‘단축키 수정’에서 Ctrl·Alt·Shift·Win 중 하나 이상과 F1~F8 또는 숫자 1~8(키보드 윗줄)을 선택한 뒤 ‘적용’을 누릅니다. 선택한 조합은 여덟 번호에 공통으로 적용됩니다.",
-        "같은 단축키를 다시 누르면 서로 겹치는 창이 차례로 맨 앞으로 이동합니다. 우클릭 → ‘현재 슬롯에 저장된 창만 순환’은 기본값이 체크입니다. 체크하면 이 배치에 펼쳐진 상태로 저장된 창만, 해제하면 저장 여부와 관계없이 현재 서로 겹치는 모든 창을 순환합니다. 현재 최소화된 창과 가장자리만 맞닿은 창은 두 모드에서 모두 제외됩니다.",
+        "같은 단축키를 다시 누르면 서로 겹치는 창이 차례로 맨 앞으로 이동합니다. 작게 줄인 저장 창은 겹치지 않아도 저장된 크기와 위치로 복구됩니다. 우클릭 → ‘현재 슬롯에 저장된 창만 순환’은 기본값이 체크입니다. 체크하면 이 배치에 펼쳐진 상태로 저장된 창만, 해제하면 저장 여부와 관계없이 현재 서로 겹치는 모든 창을 순환합니다. 현재 최소화된 창과 가장자리만 맞닿은 창은 두 모드에서 모두 제외됩니다.",
         "트레이 아이콘 우클릭 → 워크스페이스 이름 → ‘불러오기’로도 배치를 복구할 수 있습니다. 같은 메뉴에서 ‘저장’, ‘이름 변경’, ‘삭제’를 선택할 수 있습니다. 저장 확인창에는 기존 이름이 표시됩니다.",
         "‘Windows 시작 시 자동 실행’과 ‘로그인 시 저장한 앱과 창 배치 불러오기’는 기본으로 켜져 있습니다. 로그인하면 선택된 워크스페이스의 앱과 창 배치를 복구합니다.",
         "우클릭 → ‘화면 채우기’에서 모니터를 선택하면 그 화면의 창만 정렬합니다. 모니터 세 대를 가로로 두면 왼쪽·가운데·오른쪽, 세로로 두면 위쪽·가운데·아래쪽으로 표시됩니다. 여러 화면을 함께 채우려면 ‘모든 모니터’를 선택합니다. 좌우는 1:3·1:2·1:1 또는 그 반대, 상하는 반쪽이나 전체 높이에 맞춥니다."
       ],
-      "version": "1.9.1",
-      "sha256": "01f70cdd334d74d6957d1364b0c228cbd48453cb30cc4ffffe1545046798b72f",
-      "size": 114688,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/Workspacer-v1.9.1-01f70cdd334d/Workspacer.exe?download=1"
+      "version": "1.9.2",
+      "sha256": "e62db118999662c78499e614d4b8f7c8800e74f5754fbf28c06a3f6d6bcb9acd",
+      "size": 118272,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/Workspacer-v1.9.2-e62db1189996/Workspacer.exe?download=1"
     }
   }
 }
