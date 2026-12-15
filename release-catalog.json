@@ -36,10 +36,10 @@
       "filename": "AppOrganizer.exe",
       "platform": "Windows",
       "description": "",
-      "version": "1.1.0",
-      "sha256": "8728cec6656cd71efd2443009e9582474575a2c0fc209aed9862ca26bea7f559",
+      "version": "1.1.1",
+      "sha256": "6e7d12250963a20639e927470b8ade74a2b3359a20f8f93deb22ed6b59afa1f1",
       "size": 132608,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.1.0-8728cec6656c/AppOrganizer.exe?download=1"
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/AppOrganizer-v1.1.1-6e7d12250963/AppOrganizer.exe?download=1"
     },
     "Workspacer": {
       "title": "Workspacer",
@@ -49,8 +49,8 @@
       "image": "workspacer-monitor-fill.png",
       "imageAlt": "화면 채우기의 좌우 1:3, 1:2, 1:1 분할 예시. 가운데 화면은 오른쪽 두 창을 위아래 반씩 배치한 모습입니다.",
       "usage": [
-        "Workspacer.exe를 계속 사용할 폴더에 저장한 뒤 실행합니다. 처음 실행하면 현재 배치가 자동 저장됩니다. 이전 버전을 수동 업데이트할 때는 기존 트레이 앱을 종료한 뒤 새 파일을 실행합니다.",
-        "트레이 아이콘을 우클릭하면 1~8번이 항상 표시됩니다. 빈 번호 → ‘저장’에서 이름을 입력하고 현재 배치를 저장합니다. 최대 8개까지 사용할 수 있습니다.",
+        "Workspacer.exe를 계속 사용할 폴더에 저장한 뒤 실행합니다. 새로 설치하면 1~8번이 모두 비어 있습니다. 업데이트할 때는 기존 트레이 앱을 종료한 뒤 새 파일을 실행합니다. 저장한 배치와 설정은 유지됩니다.",
+        "트레이 아이콘을 우클릭하면 1~8번이 항상 표시됩니다. 빈 번호 → ‘저장’에서 이름을 입력하고 현재 배치를 저장합니다. 최대 8개까지 사용할 수 있습니다. 저장·이름 변경·삭제 창은 마우스 포인터가 있는 모니터 중앙에 표시됩니다.",
         "우클릭 메뉴에서 저장된 항목을 다른 번호로 드래그하면 두 번호가 서로 바뀝니다. 빈 번호에 놓으면 그 번호로 이동합니다. 단축키도 새 번호를 따릅니다.",
         "트레이 아이콘에 마우스를 올리면 활성 워크스페이스의 번호와 이름이 표시됩니다. 좌클릭하면 저장된 항목만 표시됩니다. 항목에 마우스를 올리면 모니터 수, 창 수와 주요 앱을 확인할 수 있습니다. 선택하면 해당 배치를 불러옵니다.",
         "각 번호와 이름 아래에 단축키가 표시됩니다. 기본값은 Shift+F1~F8입니다. 우클릭 → ‘단축키 수정’에서 조합키와 F1~F8 또는 숫자 1~8(키보드 윗줄)을 선택합니다. 시작 시 다른 앱이 사용 중인 단축키는 자동으로 등록을 재시도합니다.",
@@ -60,10 +60,10 @@
         "‘Windows 시작 시 자동 실행’과 ‘로그인 시 저장한 앱과 창 배치 불러오기’는 기본으로 켜져 있습니다. 로그인하면 선택된 워크스페이스의 앱과 창 배치를 복구합니다.",
         "우클릭 → ‘화면 채우기’에서 모니터를 선택하면 그 화면의 창만 정렬합니다. 모니터 세 대를 가로로 두면 왼쪽·가운데·오른쪽, 세로로 두면 위쪽·가운데·아래쪽으로 표시됩니다. 여러 화면을 함께 채우려면 ‘모든 모니터’를 선택합니다. 좌우는 1:3·1:2·1:1 또는 그 반대, 상하는 반쪽이나 전체 높이에 맞춥니다."
       ],
-      "version": "1.1.0",
-      "sha256": "8728cec6656cd71efd2443009e9582474575a2c0fc209aed9862ca26bea7f559",
+      "version": "1.1.1",
+      "sha256": "6e7d12250963a20639e927470b8ade74a2b3359a20f8f93deb22ed6b59afa1f1",
       "size": 132608,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/Workspacer-v1.1.0-8728cec6656c/Workspacer.exe?download=1"
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/Workspacer-v1.1.1-6e7d12250963/Workspacer.exe?download=1"
     }
   }
 }
