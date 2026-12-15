@@ -6,10 +6,10 @@
       "filename": "RedPen.exe",
       "platform": "Windows",
       "description": "",
-      "version": "1.0.50",
-      "sha256": "6f4bc18325d7a3c11a39df0418a60fcbdbe33e9db6b2eb778a1b2cac6d276cab",
-      "size": 66253548,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/RedPen-v1.0.50-6f4bc18325d7/RedPen.exe?download=1"
+      "version": "1.0.60",
+      "sha256": "99619cc471102cfce1d2e1ea400c40f5cc832a24862321cf3953c7c2ebb1851b",
+      "size": 66263590,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/RedPen-v1.0.60-99619cc47110/RedPen.exe?download=1"
     },
     "NightDim": {
       "title": "NightDim",
