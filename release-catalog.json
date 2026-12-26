@@ -16,10 +16,10 @@
       "filename": "NightDim.exe",
       "platform": "Windows",
       "description": "",
-      "version": "1.6.1",
-      "sha256": "107ee696eebc975dcb1707f5fc0fc473ded6c0c72cf89fc9ee581daac9371a23",
-      "size": 86016,
-      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/NightDim-v1.6.1-107ee696eebc/NightDim.exe?download=1"
+      "version": "1.6.2",
+      "sha256": "ddb9633d9953ec932b0abc445796b16a9e3311fae9d237896d8c679690e1929a",
+      "size": 88576,
+      "url": "https://github.com/retro-venus/retrovenus-apps/releases/download/NightDim-v1.6.2-ddb9633d9953/NightDim.exe?download=1"
     },
     "CintiqFanKeeper": {
       "title": "Cintiq Fan Keeper",
